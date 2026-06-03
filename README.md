@@ -21,8 +21,8 @@ Repo: https://github.com/mattywebdev/willow-thorn-florist-demo
 
 ## Skills
 
-Python, Django, Django deployment, Django REST Framework, HTML, CSS, JavaScript, Bootstrap, Git, Linux, Nginx, Gunicorn, DigitalOcean, SQLite, VPS deployment, static/media file handling
+Python, Django, Django REST Framework, HTML, CSS, JavaScript, Bootstrap, Git, Linux, Nginx, Gunicorn, DigitalOcean, SQLite, VPS deployment, static/media file handling
 
 ## Currently
 
-Currently looking for junior web developer or IT support roles where I can contribute, keep learning, and maintain real systems.
+Looking for junior web developer or IT support roles where I can contribute, keep learning, and maintain real systems.
