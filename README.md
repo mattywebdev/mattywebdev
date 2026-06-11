@@ -11,7 +11,7 @@ Self-taught Django developer building and deploying full-stack web applications 
 My main portfolio site with live project showcases, deployed apps, GitHub repositories, and contact details:
 
 👉 **[Visit matty-dev.com](https://matty-dev.com)**
-
+**Repo:** [github.com/mattywebdev/portfolio](https://github.com/mattywebdev/portfolio)
 ## Featured Projects
 
 ### Django Music Shop
