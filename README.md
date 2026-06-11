@@ -11,7 +11,7 @@ Repo: https://github.com/mattywebdev/django-music-shop
 
 ### Affiliate Review Site
 Django product review platform with articles, product listings, click tracking, and analytics.  
-Live: https://matty-dev.com  
+Live: https://affiliate.matty-dev.com  
 Repo: https://github.com/mattywebdev/affiliate-site
 
 ### Willow & Thorn Florist Demo
